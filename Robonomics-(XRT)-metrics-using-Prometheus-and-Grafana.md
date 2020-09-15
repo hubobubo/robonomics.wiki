@@ -347,6 +347,59 @@ sudo systemctl status prometheus
 ```
 We now have _Prometheus_ and _Node Exporter_ as well as _Robonomic Exporter_ installed, configured, and running. Now move on to Grafana
 ### Step 9 - Setting up Grafana
-The last step is to connect Prometheus as a Data Source in Grafana. For purpose of this tutorial we will use free cloud-based grafana which allow to have up to 5 dashboards. Simply go to [grafana.com](https://grafana.com/) create new account and login to your newly created grafana instance.
+The last step is to connect Prometheus as a Data Source in Grafana. For purpose of this tutorial we will use free cloud-based grafana which allow to have up to 5 dashboards as well as dedicated [Robonomics dashboard](https://grafana.com/grafana/dashboards/13015). Simply go to [grafana.com](https://grafana.com/) create new account and login to your newly created grafana instance.
 
-![Import dashboard](https://ibb.co/tsDGQ1X)
+At the beginning we must add to Grafana new _**Data Source**_ which in our case will be Prometheus server.
+Go to Data Source:
+
+>![DataSource](https://i.ibb.co/D88cCcC/grafana-6-2020-09-15-19-18-50-Window.png)
+
+Then click **_Add data source_**
+
+>![DataSource](https://i.ibb.co/h2JPsKB/grafana-7-2020-09-15-19-18-50-Window.png)
+
+Next select _**Prometheus**_
+
+>![DataSource](https://i.ibb.co/nBNNmyw/grafana-8-2020-09-15-19-18-50-Window.png)
+
+In new screen put your **_Prometheus server IP adress with 9090 port_**
+
+> ![DataSource](https://i.ibb.co/HGyDw6X/grafana-9-2020-09-15-19-18-50-Window.png)
+
+After that _**Save & Test**_ if you did all steps you should be green and ready to go for importing dashboard. On the main site click to **+** and then **Import** as shown on the pic below:
+
+> ![Import dashboard](https://i.ibb.co/BZBpcYN/grafana-1-2020-09-15-19-18-50-Window.png)
+
+Then you should see Import page:
+
+> ![Import page](https://i.ibb.co/7Cm7Mg5/grafana-2-2020-09-15-19-18-50-Window.png)
+
+In the _Grafana.com dashboard url or id_ write _**13015**_ (as this is ID of the Robonomic dashboard)
+
+> ![Import Robonomic dashboard](https://i.ibb.co/sRNZ5p2/grafana-3-2020-09-15-19-18-50-Window.png)
+
+After loading external dashboard you will get this screen:
+
+> ![XRT 13015 dashboard import](https://i.ibb.co/2nc7vm6/grafana-4-2020-09-15-19-18-50-Window.png)
+
+The last step is to choose previously created **_Data Source_** and click _**Import**_
+
+> ![Prometheus as a DataSource](https://i.ibb.co/YjQrqSV/grafana-5-2020-09-15-19-18-50-Window.png)
+
+THAT'S IT ! At this point you should see imported dashboard. 
+
+
+### References
+```
+https://www.digitalocean.com/community/tutorials/how-to-install-prometheus-on-ubuntu-16-04
+https://medium.com/htc-research-engineering-blog/build-a-monitoring-dashboard-by-prometheus-grafana-741a7d949ec2
+https://prometheus.io/docs/visualization/grafana/
+https://prometheus.io/docs/guides/node-exporter/
+https://prometheus.io/docs/prometheus/latest/querying/basics/
+https://substrate.dev/docs/en/tutorials/visualize-node-metrics/
+https://github.com/paritytech/substrate/tree/master/utils/prometheus
+https://github.com/w3f/polkadot-dashboard
+https://grafana.com/grafana/dashboards/12425
+https://grafana.com/grafana/dashboards/11074
+https://grafana.com/grafana/dashboards/13015
+```
