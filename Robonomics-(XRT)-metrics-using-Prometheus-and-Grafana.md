@@ -349,3 +349,4 @@ We now have _Prometheus_ and _Node Exporter_ as well as _Robonomic Exporter_ ins
 ### Step 9 - Setting up Grafana
 The last step is to connect Prometheus as a Data Source in Grafana. For purpose of this tutorial we will use free cloud-based grafana which allow to have up to 5 dashboards. Simply go to [grafana.com](https://grafana.com/) create new account and login to your newly created grafana instance.
 
+![Import dashboard](https://ibb.co/tsDGQ1X)
