@@ -4,6 +4,8 @@
 To better monitor and maintain Robonomics node(s) it's good to setup a monitoring based on Prometheus Server and Grafana. This doc will show how to configure each one of it to fully monitor your node.
 
 ###  Prerequisites
+* [Server Setup with Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-18-04) 
+* [Robonomics parachain collator installed](https://blog.aira.life/installing-and-running-the-robonomics-validator-in-the-polkadot-network-487ad4c1a567)
 * Make sure you have robonomics.service working on your machine and port 9615 is reachable 
 
 ### Step 1 — Creating Service Users
