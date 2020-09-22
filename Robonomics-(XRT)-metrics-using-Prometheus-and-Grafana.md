@@ -146,7 +146,6 @@ sudo nano /etc/systemd/system/prometheus.service
 ```
 The service file tells _systemd_ to run Prometheus as the prometheus user, with the configuration file located in the _/etc/prometheus/prometheus.yml_ directory and to store its data in the _/var/lib/prometheus_ directory.Copy the following content into the file:
 ```
-Prometheus service file - /etc/systemd/system/prometheus.service
 [Unit]
 Description=Prometheus
 Wants=network-online.target
