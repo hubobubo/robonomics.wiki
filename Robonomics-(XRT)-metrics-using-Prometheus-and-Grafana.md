@@ -314,7 +314,8 @@ Open the configuration file.
 sudo nano /etc/prometheus/prometheus.yml
 ```
 At the end of the scrape_configs block, add a new entry called robonomic_exporter.
-``` - job_name: 'robonomics_exporter'
+``` 
+  - job_name: 'robonomics_exporter'
     scrape_interval: 5s
     static_configs:
       - targets: ['localhost:9615']
